@@ -1,0 +1,21 @@
+:root {
+  --dorado: #c5a059;
+  --oscuro: #1a1a1a;
+  --blanco: #ffffff;
+  --gris-oscuro: #2d2d2d;
+  --whatsapp: #25d366;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--blanco);
+  color: var(--oscuro);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
